@@ -1,0 +1,39 @@
+
+NYC YELLOW TAXI DATASET
+=======================
+
+Dataset Name:
+NYC Yellow Taxi Trip Records
+
+Data Source:
+New York City Taxi and Limousine Commission (TLC)
+
+Dataset Files:
+
+1. February 2024
+File Name: yellow_tripdata_2024-02.parquet
+Download:
+https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-02.parquet
+
+2. March 2024
+File Name: yellow_tripdata_2024-03.parquet
+Download:
+https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-03.parquet
+
+3. Taxi Zone Lookup
+File Name: taxi_zone_lookup.csv
+Download:
+https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv
+
+Data Formats:
+- Parquet
+- CSV
+
+Dataset Description:
+The dataset contains NYC Yellow Taxi trip records,
+including pickup and drop-off information, trip distance,
+passenger count, payment information, and fare details.
+
+Purpose:
+This dataset is used for Big Data analysis and
+exploring taxi trip patterns.
